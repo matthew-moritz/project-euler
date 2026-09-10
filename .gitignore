@@ -1,4 +1,13 @@
-.vscode
+# Editors
+.vscode/
+.idea/
 
-.fake
-.ionide
+# .NET / F#
+bin/
+obj/
+.fake/
+.ionide/
+
+# Python
+__pycache__/
+*.pyc
