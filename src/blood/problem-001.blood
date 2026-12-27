@@ -16,13 +16,6 @@ fn solve() -> u64 {
     sum
 }
 
-pub fn main() fails { std.sys.IoError } {
-    provide { std.sys.Host } {
-        let answer = solve()
-        std.sys.Stdio.write_out("$answer\n")?
-    }
-}
-
 test "p001 solution" {
     let _ = dbg(solve())
 }
